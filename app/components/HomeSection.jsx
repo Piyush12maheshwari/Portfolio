@@ -3,7 +3,7 @@ import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import { FaGithub, FaLinkedin, FaExternalLinkAlt } from "react-icons/fa";
-import { SiHackerrank } from "react-icons/si";
+import { SiLeetcode } from "react-icons/si";
 
 const HomeSection = () => {
   const [roleIndex, setRoleIndex] = useState(0);
@@ -121,16 +121,16 @@ const HomeSection = () => {
             {[
               {
                 icon: <FaGithub />,
-                link: "https://github.com/yadavharsh555",
+                link: "https://github.com/Piyush12maheshwari",
                 name: "GitHub",
               },
               {
                 icon: <FaLinkedin />,
-                link: "https://www.linkedin.com/in/harsh-yadav-8a1366266",
+                link: "https://www.linkedin.com/in/piyush-maheshwari-117136290/",
                 name: "LinkedIn",
               },
               {
-                icon: <SiHackerrank />,
+                icon: <SiLeetcode />,
                 link: "https://leetcode.com/u/piyush_maheshwari/",
                 name: "LeetCode",
               },
